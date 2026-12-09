@@ -1,20 +1,20 @@
 {
-  "name": "csp_toolkit",
-  "package": "csp-toolkit",
-  "version": "1.0.0",
-  "title": "مكتبة csp_toolkit — مكتبة csp_toolkit للغة APL للغة APL",
-  "description": "مكتبة csp_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة csp_toolkit.",
-  "entry": "csp_toolkit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "csp-toolkit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "csp_toolkit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-csp_toolkit"
+ "name": "csp_toolkit",
+ "package": "csp-toolkit",
+ "version": "1.0.0",
+ "title": "مكتبة csp_toolkit للغة APL",
+ "description": "مكتبة csp_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة csp_toolkit.",
+ "entry": "csp_toolkit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "csp-toolkit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "csp_toolkit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-csp_toolkit"
 }
