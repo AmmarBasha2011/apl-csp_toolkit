@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة csp_toolkit للغة APL
 
 مكتبة csp_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `csp_toolkit`.
